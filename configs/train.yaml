@@ -1,0 +1,11 @@
+# Training configuration for train.py (command-line flags override these values).
+model: yolo11n.pt      # pretrained checkpoint to fine-tune, or a model YAML to train from scratch
+data: coco8.yaml       # dataset YAML in YOLO format (coco8.yaml is a tiny public sample dataset)
+epochs: 50
+imgsz: 640
+batch: 16
+patience: 20           # early stopping after this many epochs without improvement
+device: null           # null = auto (GPU if available, otherwise CPU); or "cpu", "0"
+project: runs/detect
+name: train
+seed: 0

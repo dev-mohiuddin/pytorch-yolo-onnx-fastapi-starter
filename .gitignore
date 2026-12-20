@@ -1,0 +1,26 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# model weights and exports (large binary files)
+*.pt
+*.onnx
+*.engine
+runs/
+datasets/
+
+# sample images generated locally
+samples/*
+!samples/.gitkeep
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+*.log
